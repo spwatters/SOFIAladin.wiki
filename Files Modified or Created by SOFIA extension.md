@@ -1,4 +1,4 @@
-Source files with `@SOFIA_Aladin-extension` comment tags in them have been created or modified with code for the SOFIA extension
+Source files with `@SOFIA_Aladin-extension` comment tags in them have been created or modified for the SOFIA extension
 
 ***
 
