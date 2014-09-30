@@ -1,3 +1,3 @@
 Welcome
 
-[Files Modified or Created by SOFIA extension](../SOFIA_Aladin-Extension-Comment-Tag)
+[Files Modified or Created by SOFIA extension](../Files-Modified-or-Created-by-SOFIA-extension)
