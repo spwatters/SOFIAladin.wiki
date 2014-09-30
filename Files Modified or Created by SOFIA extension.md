@@ -2,7 +2,7 @@ Source files with `@SOFIA_Aladin-extension` comment tags in them have been creat
 
 ***
 
-##### Modified CDS Aladin files:
+##### Modified Aladin files:
  1. `cds.aladin.Aladin`
  2. `cds.aladin.Calque`
  3. `cds.aladin.ViewSimple`
