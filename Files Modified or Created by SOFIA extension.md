@@ -20,9 +20,5 @@ Source files with `@SOFIA_Aladin-extension` comment tags in them have been creat
  8. `sofia.Vizier.java`
  9. `sofia.dcs.AladinObj.java`
  10. `sofia.dcs.DCSUtils.java`
- 11. `sofia.dcs.Pointing.java`
- 12. `sofia.dcs.obsplan.FixedTarget.java`
- 13. `sofia.dcs.obsplan.NAIFTarget.java`
- 14. `sofia.dcs.obsplan.Observation.java`
- 15. `sofia.dcs.obsplan.ObservingPlan.java`
- 16. `build.xml`
+ 11. `sofia.dcs.ObSCoord.java`
+ 12. `build.xml`
