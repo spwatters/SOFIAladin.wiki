@@ -18,7 +18,7 @@ Source files with `@SOFIA_Aladin-extension` comment tags in them have been creat
  6. `sofia.Imager.java`
  7. `sofia.SciInstrument.java`
  8. `sofia.Vizier.java`
- 9. 'sofia.ObsPlanTrackReporter.java'
- 10. 'sofia.SciObsTrackReport.java'
+ 9. `sofia.ObsPlanTrackReporter.java`
+ 10. `sofia.SciObsTrackReport.java`
  11. `sofia.dcs.SciObs.java`
  12. `build.xml`
