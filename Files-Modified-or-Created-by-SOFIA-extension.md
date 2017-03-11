@@ -7,7 +7,8 @@ Source files with `@SOFIA_Aladin-extension` comment tags in them have been creat
  2. `cds.aladin.Calque`
  3. `cds.aladin.ViewSimple`
  4. `cds.aladin.Command`
- 5. `Aladin0.string`
+ 5. `Aladin.string`
+ 6. `Aladin0.string`
 
 ##### New SOFIA_Aladin files:
  1. `cds.aladin.SOFIA_Aladin.java`
