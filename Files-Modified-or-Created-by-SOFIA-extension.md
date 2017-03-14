@@ -1,4 +1,4 @@
-Source files with `@SOFIA_Aladin-extension` comment tags in them have been created or modified for the SOFIA extension
+Source files with `@SOFIAladin-extension` comment tags in them have been created or modified for the SOFIA extension
 
 ***
 
@@ -10,7 +10,7 @@ Source files with `@SOFIA_Aladin-extension` comment tags in them have been creat
  5. `Aladin.string`
  6. `Aladin0.string`
 
-##### New SOFIA_Aladin files:
+##### New SOFIAladin files:
  1. `cds.aladin.SOFIAladin.java`
  2. `cds.aladin.CatalogPanel.java`
  3. `cds.aladin.ExportPosDialog.java`
