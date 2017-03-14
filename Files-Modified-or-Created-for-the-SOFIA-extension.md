@@ -12,10 +12,10 @@ Source files with `@SOFIAladin-extension` comment tags in them have been created
 
 ##### New SOFIAladin files:
  1. [`cds.aladin.SOFIAladin.java`](../blob/master/src/cds/aladin/SOFIAladin.java)
- 2. [`cds.aladin.CatalogPanel.java`](../blob/master/src/cds/aladin/Aladin.java)
- 3. [`cds.aladin.ExportPosDialog.java`](../blob/master/src/cds/aladin/Aladin.java)
- 4. [`cds.aladin.AltAzFov.java`](../blob/master/src/cds/aladin/Aladin.java)
- 5. [`cds.aladin.ExportPosLog.java`](../blob/master/src/cds/aladin/Aladin.java)
+ 2. [`cds.aladin.CatalogPanel.java`](../blob/master/src/cds/aladin/CatalogPanel.java)
+ 3. [`cds.aladin.ExportPosDialog.java`](../blob/master/src/cds/aladin/ExportPosDialog.java)
+ 4. [`cds.aladin.AltAzFov.java`](../blob/master/src/cds/aladin/AltAzFov.java)
+ 5. [`cds.aladin.ExportPosLog.java`](../blob/master/src/cds/aladin/ExportPosLog.java)
  6. [`sofia.Imager.java`](../blob/master/src/sofia/Imager.java)
  7. [`sofia.SciInstrument.java`](../blob/master/src/sofia/SciInstrument.java)
  8. [`sofia.Vizier.java`](../blob/master/src/sofia/Vizier.java)
