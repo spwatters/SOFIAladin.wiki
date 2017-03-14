@@ -11,7 +11,7 @@ Source files with `@SOFIAladin-extension` comment tags in them have been created
  6. `Aladin0.string`
 
 ##### New SOFIAladin files:
- 1. [`cds.aladin.SOFIAladin.java`](../../src/cds/aladin/SOFIAladin.java)
+ 1. [`cds.aladin.SOFIAladin.java`](../../blob/master/src/cds/aladin/SOFIAladin.java)
  2. `cds.aladin.CatalogPanel.java`
  3. `cds.aladin.ExportPosDialog.java`
  4. `cds.aladin.AltAzFov.java`
