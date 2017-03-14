@@ -21,5 +21,5 @@ Source files with `@SOFIAladin-extension` comment tags in them have been created
  8. [`sofia.Vizier.java`](../blob/master/src/sofia/Vizier.java)
  9. [`sofia.ObsPlanTrackReporter.java`](../blob/master/src/sofia/ObsPlanTrackReporter.java)
  10. [`sofia.SciObsTrackReport.java`](../blob/master/src/sofia/SciObsTrackReport.java)
- 11. [`sofia.dcs.SciObs.java`](../blob/master/src/sofia/SciObs.java)
+ 11. [`sofia.dcs.SciObs.java`](../blob/master/src/sofia/dcs/SciObs.java)
  12. [`build.xml`](../blob/master/build.xml)
