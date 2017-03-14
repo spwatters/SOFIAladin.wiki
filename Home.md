@@ -1,2 +1,2 @@
-* [Help for SOFIAladin](./Help-with-SOFIAladin)
+* [Help for SOFIAladin](./Help-for-SOFIAladin)
 * [Files Modified or Created for the SOFIA extension](./Files-Modified-or-Created-for-the-SOFIA-extension)
