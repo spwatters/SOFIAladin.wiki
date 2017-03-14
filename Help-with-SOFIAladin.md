@@ -3,5 +3,5 @@
 * [Aladin User Manual (pdf)](http://aladin.u-strasbg.fr/java/AladinManual6.pdf)
 * [Aladin FAQ](http://aladin.u-strasbg.fr/java/FAQ.htx)
 
-#####SOFIA_Aladin Help
+#####SOFIAladin Help
 * TODO:
