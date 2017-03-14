@@ -3,7 +3,7 @@ Source files with `@SOFIAladin-extension` comment tags in them have been created
 ***
 
 ##### Modified Aladin files:
- 1. `cds.aladin.Aladin`
+ 1. [`cds.aladin.Aladin`](../blob/master/src/cds/aladin/Aladin.java)
  2. `cds.aladin.Calque`
  3. `cds.aladin.ViewSimple`
  4. `cds.aladin.Command`
